@@ -1,5 +1,8 @@
 """The Funniest 2030 Prediction in One Line — entry program.
 
+Revision note: gate checks (1-160 chars, single line) run before any
+write, so a bad edit to the line fails loudly instead of at grading.
+
 The joke
 --------
 By 2030 the machines will have quietly taken over the hard parts of
